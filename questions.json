@@ -1,0 +1,34 @@
+{
+  "heading": "G6_Theme_Writing",
+  "topics": [
+    {
+      "heading": "Theme Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Create a sentence using the word “solitude.”",
+          "text_area": "",
+          "answer": ["After the long journey, Rahul enjoyed the solitude of sitting by the quiet lake."]
+        },
+        {
+          "questionNo": 2,
+          "question": "Create a sentence using the word “forging.”",
+          "text_area": "",
+          "answer": ["By solving problems together, the teammates were forging a strong bond of trust."]
+        },
+        {
+          "questionNo": 3,
+          "question": "Create a sentence using the idiom “stick to your guns.”",
+          "text_area": "",
+          "answer": ["Even when her friends disagreed, Austin chose to stick to her guns and follow her plan."]
+        },
+        {
+          "questionNo": 4,
+          "question": "Choose one theme from the following list:<ul><li>Reponsibility</li> <li>Perseverance </li><li>Helping Others </li><li>Self-Confidence </li><li>Respect</li></ul>Write a short story of 100–150 words based on your chosen theme. Show the theme clearly through the characters’ actions, thoughts, and how they change by the end of the story. Make sure your story has a clear beginning, middle, and conclusion.",
+          "text_area": "",
+          "answer": [""]
+        }
+      ]
+    }
+  ]
+}
